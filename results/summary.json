@@ -1,0 +1,39 @@
+{
+ "weeks": 31,
+ "products": 41,
+ "test_weeks": 10,
+ "zero_order_weeks_share": 0.2731707317073171,
+ "forecast": {
+  "naive": {
+   "wape": 0.4192869483701663,
+   "mase_vs_naive": 1.0
+  },
+  "mean4": {
+   "wape": 0.34681499607076227,
+   "mase_vs_naive": 0.8271542851951063
+  },
+  "ridge": {
+   "wape": 0.39912882179322307,
+   "mase_vs_naive": 0.9519228379149388
+  },
+  "ridge_graph": {
+   "wape": 0.41539525097965474,
+   "mase_vs_naive": 0.9907182958934468
+  },
+  "ridge_graph_minus_ridge_wape_ci": [
+   0.010045044646412184,
+   0.021622640644583226
+  ],
+  "ridge_minus_mean4_wape_ci": [
+   0.03368609179611129,
+   0.0632721906791099
+  ]
+ },
+ "shortfall": {
+  "n": 298,
+  "base_rate": 0.16778523489932887,
+  "auroc": 0.7912903225806451,
+  "recall_at_20pct_alerts": 0.5,
+  "precision_at_20pct_alerts": 0.4166666666666667
+ }
+}

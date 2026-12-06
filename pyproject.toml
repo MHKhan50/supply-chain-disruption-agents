@@ -1,0 +1,8 @@
+[project]
+name = "supplywatch"
+version = "0.1.0"
+description = "Next-week demand and delivery-shortfall warning on the SupplyGraph FMCG data"
+requires-python = ">=3.9"
+dependencies = ["numpy", "pandas", "scikit-learn"]
+license = {text = "MIT"}
+authors = [{name = "Muzammal Hussain"}]
