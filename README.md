@@ -34,6 +34,8 @@ Intervals: bootstrap over products.
 | ridge, own lags | 0.399 | 0.952 |
 | ridge, own + sub-group lags | 0.415 | 0.991 |
 
+![Forecast error by method](figures/order_forecasts.png)
+
 - Ridge minus 4-week mean, WAPE: +0.034 to +0.063 (95% interval): the learned model is **worse**.
 - Adding the sub-group (graph) lags, WAPE: +0.010 to +0.022: the graph **hurts**.
 
