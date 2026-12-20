@@ -74,3 +74,9 @@ Output: `results/summary.json`.
 
 ## Licence and citation
 Code: MIT. See `CITATION.cff`. SupplyGraph keeps its own licence (LGPL-2.1).
+
+## Authors
+
+**Muzammal Hussain**
+
+Software engineer, data scientist and AI researcher based in Glasgow, United Kingdom (ORCID: [0009-0001-2570-5686](https://orcid.org/0009-0001-2570-5686)).
