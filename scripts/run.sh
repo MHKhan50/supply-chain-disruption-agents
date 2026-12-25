@@ -1,7 +1,7 @@
 #!/bin/bash
-# Downloads SupplyGraph from the authors' GitHub repository (not committed), runs tests and the backtest (< 1 minute).
-set -e
+# Installs the package, runs the tests, downloads SupplyGraph (not committed) and runs the full backtest (~30 s on CPU).
+set -euo pipefail
 cd "$(dirname "$0")/.."
-python3 -m pip install --user -q numpy pandas scikit-learn pytest
-PYTHONPATH=src python3 -m pytest -q
-PYTHONPATH=src python3 -m supplywatch.run
+python3 -m pip install -q -e ".[dev]"
+python3 -m pytest -q
+supplywatch --data data --out results --figures figures

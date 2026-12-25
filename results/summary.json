@@ -1,39 +1,315 @@
 {
+ "version": "0.2.0",
  "weeks": 31,
- "products": 41,
- "test_weeks": 10,
- "zero_order_weeks_share": 0.2731707317073171,
- "forecast": {
-  "naive": {
-   "wape": 0.4192869483701663,
-   "mase_vs_naive": 1.0
+ "horizons": {
+  "1": {
+   "rows": 410,
+   "products": 41,
+   "test_weeks": 10,
+   "zero_order_share": 0.2731707317073171,
+   "forecast": {
+    "naive": {
+     "wape": 0.4192869483701663,
+     "mase_vs_naive": 1.0,
+     "bias": -0.024578217299121293
+    },
+    "mean4": {
+     "wape": 0.34681499607076227,
+     "mase_vs_naive": 0.8271542851951063,
+     "bias": -0.04291802942094755
+    },
+    "croston": {
+     "wape": 0.3295876446303007,
+     "mase_vs_naive": 0.7860670262011715,
+     "bias": 0.13644470192083172
+    },
+    "sba": {
+     "wape": 0.313821810153734,
+     "mase_vs_naive": 0.7484654873556364,
+     "bias": 0.07962246682479009
+    },
+    "tsb": {
+     "wape": 0.31915844356804807,
+     "mase_vs_naive": 0.7611933660436289,
+     "bias": 0.11270042446119218
+    },
+    "ridge": {
+     "wape": 0.39912882179322057,
+     "mase_vs_naive": 0.9519228379149328,
+     "bias": -0.1655639929680233
+    },
+    "ridge_graph": {
+     "wape": 0.41539525097965124,
+     "mase_vs_naive": 0.9907182958934385,
+     "bias": -0.15091941983070134
+    },
+    "gbm_poisson": {
+     "wape": 0.48811133812752744,
+     "mase_vs_naive": 1.164146272677679,
+     "bias": -0.09902243972757414
+    }
+   },
+   "shortfall": {
+    "rows": 298,
+    "base_rate": 0.16778523489932887,
+    "last_week_rule": {
+     "auroc": 0.5480645161290323,
+     "average_precision": 0.2125675443913762,
+     "recall_at_rate": 0.3,
+     "precision_at_rate": 0.25
+    },
+    "logistic": {
+     "auroc": 0.7915322580645161,
+     "average_precision": 0.38822079626699607,
+     "recall_at_rate": 0.5,
+     "precision_at_rate": 0.4166666666666667
+    },
+    "gbm": {
+     "auroc": 0.7462096774193548,
+     "average_precision": 0.3452208568446099,
+     "recall_at_rate": 0.44,
+     "precision_at_rate": 0.36666666666666664
+    }
+   },
+   "best_forecaster": "sba",
+   "wape_difference_vs_mean4_ci": {
+    "naive": [
+     0.052201609609210414,
+     0.09657994464472108
+    ],
+    "croston": [
+     -0.04113149137809517,
+     0.0013859652014970554
+    ],
+    "sba": [
+     -0.04745002739716332,
+     -0.019950636454996493
+    ],
+    "tsb": [
+     -0.04428609298526449,
+     -0.013963501015477052
+    ],
+    "ridge": [
+     0.03273102302128213,
+     0.06362324365464499
+    ],
+    "ridge_graph": [
+     0.04458746884256622,
+     0.08329118141876903
+    ],
+    "gbm_poisson": [
+     0.09898996200403744,
+     0.167394942635375
+    ]
+   }
   },
-  "mean4": {
-   "wape": 0.34681499607076227,
-   "mase_vs_naive": 0.8271542851951063
-  },
-  "ridge": {
-   "wape": 0.39912882179322307,
-   "mase_vs_naive": 0.9519228379149388
-  },
-  "ridge_graph": {
-   "wape": 0.41539525097965474,
-   "mase_vs_naive": 0.9907182958934468
-  },
-  "ridge_graph_minus_ridge_wape_ci": [
-   0.010045044646412184,
-   0.021622640644583226
-  ],
-  "ridge_minus_mean4_wape_ci": [
-   0.03368609179611129,
-   0.0632721906791099
-  ]
+  "2": {
+   "rows": 410,
+   "products": 41,
+   "test_weeks": 10,
+   "zero_order_share": 0.2731707317073171,
+   "forecast": {
+    "naive": {
+     "wape": 0.4303537524568577,
+     "mase_vs_naive": 1.0,
+     "bias": -0.06676522652364995
+    },
+    "mean4": {
+     "wape": 0.33145510388861743,
+     "mase_vs_naive": 0.7701922011748819,
+     "bias": -0.05039573767940557
+    },
+    "croston": {
+     "wape": 0.3404537596583369,
+     "mase_vs_naive": 0.7911021054532734,
+     "bias": 0.1543374650781112
+    },
+    "sba": {
+     "wape": 0.32037256774120265,
+     "mase_vs_naive": 0.7444400470827067,
+     "bias": 0.09662059182420558
+    },
+    "tsb": {
+     "wape": 0.328251907120593,
+     "mase_vs_naive": 0.7627490297148036,
+     "bias": 0.12914658733826323
+    },
+    "ridge": {
+     "wape": 0.36761308460292935,
+     "mase_vs_naive": 0.8542114074857103,
+     "bias": -0.21005732814229083
+    },
+    "ridge_graph": {
+     "wape": 0.37936250882830297,
+     "mase_vs_naive": 0.881513189236879,
+     "bias": -0.19953145277181553
+    },
+    "gbm_poisson": {
+     "wape": 0.4138260143821619,
+     "mase_vs_naive": 0.9615949948609948,
+     "bias": -0.13741610240791702
+    }
+   },
+   "shortfall": {
+    "rows": 298,
+    "base_rate": 0.16778523489932887,
+    "last_week_rule": {
+     "auroc": 0.5376209677419356,
+     "average_precision": 0.2390823395643158,
+     "recall_at_rate": 0.26,
+     "precision_at_rate": 0.21666666666666667
+    },
+    "logistic": {
+     "auroc": 0.7212096774193549,
+     "average_precision": 0.310892445486628,
+     "recall_at_rate": 0.42,
+     "precision_at_rate": 0.35
+    },
+    "gbm": {
+     "auroc": 0.6689516129032258,
+     "average_precision": 0.29237029047411484,
+     "recall_at_rate": 0.28,
+     "precision_at_rate": 0.23333333333333334
+    }
+   },
+   "best_forecaster": "sba",
+   "wape_difference_vs_mean4_ci": {
+    "naive": [
+     0.050068655434214564,
+     0.12757121414683348
+    ],
+    "croston": [
+     -0.025204369439143063,
+     0.03409534081686047
+    ],
+    "sba": [
+     -0.034741221604779514,
+     0.009641629425333744
+    ],
+    "tsb": [
+     -0.03066631181204036,
+     0.018320384624841354
+    ],
+    "ridge": [
+     0.018221253293874518,
+     0.048663485233840655
+    ],
+    "ridge_graph": [
+     0.02531208727394294,
+     0.06123275506869461
+    ],
+    "gbm_poisson": [
+     0.05302767355699086,
+     0.1098921156295577
+    ]
+   }
+  }
  },
- "shortfall": {
-  "n": 298,
-  "base_rate": 0.16778523489932887,
-  "auroc": 0.7912903225806451,
-  "recall_at_20pct_alerts": 0.5,
-  "precision_at_20pct_alerts": 0.4166666666666667
+ "cutoff_sensitivity": {
+  "0.5": {
+   "base_rate": 0.05704697986577181,
+   "last_week_rule": {
+    "auroc": 0.5335984927778941,
+    "average_precision": 0.0849814265305786,
+    "recall_at_rate": 0.29411764705882354,
+    "precision_at_rate": 0.08333333333333333
+   },
+   "logistic": {
+    "auroc": 0.859953945991208,
+    "average_precision": 0.282378314882597,
+    "recall_at_rate": 0.6470588235294118,
+    "precision_at_rate": 0.18333333333333332
+   },
+   "gbm": {
+    "auroc": 0.7741260205149676,
+    "average_precision": 0.2679970899569315,
+    "recall_at_rate": 0.5882352941176471,
+    "precision_at_rate": 0.16666666666666666
+   }
+  },
+  "0.6": {
+   "base_rate": 0.09060402684563758,
+   "last_week_rule": {
+    "auroc": 0.48489818231515647,
+    "average_precision": 0.09963619250703142,
+    "recall_at_rate": 0.18518518518518517,
+    "precision_at_rate": 0.08333333333333333
+   },
+   "logistic": {
+    "auroc": 0.8317616509498428,
+    "average_precision": 0.313699543937963,
+    "recall_at_rate": 0.5925925925925926,
+    "precision_at_rate": 0.26666666666666666
+   },
+   "gbm": {
+    "auroc": 0.8182315156484898,
+    "average_precision": 0.2848673220193344,
+    "recall_at_rate": 0.5925925925925926,
+    "precision_at_rate": 0.26666666666666666
+   }
+  },
+  "0.7": {
+   "base_rate": 0.16778523489932887,
+   "last_week_rule": {
+    "auroc": 0.5480645161290323,
+    "average_precision": 0.2125675443913762,
+    "recall_at_rate": 0.3,
+    "precision_at_rate": 0.25
+   },
+   "logistic": {
+    "auroc": 0.7915322580645161,
+    "average_precision": 0.38822079626699607,
+    "recall_at_rate": 0.5,
+    "precision_at_rate": 0.4166666666666667
+   },
+   "gbm": {
+    "auroc": 0.7462096774193548,
+    "average_precision": 0.3452208568446099,
+    "recall_at_rate": 0.44,
+    "precision_at_rate": 0.36666666666666664
+   }
+  },
+  "0.8": {
+   "base_rate": 0.2651006711409396,
+   "last_week_rule": {
+    "auroc": 0.4992774984104965,
+    "average_precision": 0.28220691601627645,
+    "recall_at_rate": 0.21518987341772153,
+    "precision_at_rate": 0.2833333333333333
+   },
+   "logistic": {
+    "auroc": 0.7356800184960408,
+    "average_precision": 0.45487617567332705,
+    "recall_at_rate": 0.4050632911392405,
+    "precision_at_rate": 0.5333333333333333
+   },
+   "gbm": {
+    "auroc": 0.7054505519912144,
+    "average_precision": 0.40155269271960026,
+    "recall_at_rate": 0.3670886075949367,
+    "precision_at_rate": 0.48333333333333334
+   }
+  },
+  "0.9": {
+   "base_rate": 0.40604026845637586,
+   "last_week_rule": {
+    "auroc": 0.4466078348975113,
+    "average_precision": 0.3889850749187286,
+    "recall_at_rate": 0.1652892561983471,
+    "precision_at_rate": 0.3333333333333333
+   },
+   "logistic": {
+    "auroc": 0.7234439930896017,
+    "average_precision": 0.6078073293525799,
+    "recall_at_rate": 0.33884297520661155,
+    "precision_at_rate": 0.6833333333333333
+   },
+   "gbm": {
+    "auroc": 0.7013587337162067,
+    "average_precision": 0.5628155399869756,
+    "recall_at_rate": 0.3140495867768595,
+    "precision_at_rate": 0.6333333333333333
+   }
+  }
  }
 }
