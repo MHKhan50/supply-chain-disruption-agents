@@ -1,6 +1,7 @@
 # Supply Chain Disruption: Demand and Shortfall Warning
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25128666.svg)](https://doi.org/10.5281/zenodo.25128666)
+[![tests](https://github.com/MHKhan50/supply-chain-disruption-agents/actions/workflows/tests.yml/badge.svg)](https://github.com/MHKhan50/supply-chain-disruption-agents/actions/workflows/tests.yml)
 
 **One week ahead, can a planner know how much each product will be ordered, and which products will be under-delivered
 to distributors?**
