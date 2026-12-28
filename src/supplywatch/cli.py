@@ -13,7 +13,13 @@ from .metrics import alert_metrics
 
 
 def main(argv=None) -> dict:
-    ap = argparse.ArgumentParser(prog="supplywatch", description=__doc__)
+    import sys
+    args = sys.argv[1:] if argv is None else list(argv)
+    if args[:1] == ["reorder"]:                       # supplywatch reorder --sales ... (for a shop's own data)
+        from .reorder import main as reorder_main
+        reorder_main(args[1:])
+        return {}
+    ap = argparse.ArgumentParser(prog="supplywatch", description=__doc__ + " Shop use: supplywatch reorder --help")
     ap.add_argument("--data", default="data", help="folder for the SupplyGraph download")
     ap.add_argument("--out", default="results")
     ap.add_argument("--figures", default="figures")

@@ -6,7 +6,7 @@
 **One and two weeks ahead, how much will each product be ordered, and which products will be under-delivered to
 distributors? And do learned models or the product graph beat methods built for lumpy demand?**
 
-Version `0.2.0` · Python 3.10+ · numpy, pandas, scikit-learn, matplotlib · CPU, about 30 seconds
+Version `0.3.0` · Python 3.10+ · numpy, pandas, scikit-learn, matplotlib · CPU, about 30 seconds
 
 ## Key findings
 
@@ -143,6 +143,26 @@ Outputs:
 - `results/predictions_h{1,2}.csv.gz`: every forecast and warning score per product-week
 - `figures/`: the three figures above
 
+## Use it for your own shop or distributor (0.3.0)
+
+The study's conclusion, put to work on your own sales export:
+
+```bash
+supplywatch reorder --sales sales.csv --stock stock.csv --lead-weeks 1 --review-weeks 1 --out reorder.csv
+```
+
+- `sales.csv`: `date, product, qty` (one row per sale line; other column names via `--date-col` etc.).
+- `stock.csv` (optional): `product, stock`.
+- Per product: weekly forecast (SBA; TSB once it has had no sales for four weeks), safety stock from its own
+  one-week-ahead errors (about 95% service), reorder point and how many to order, biggest orders first.
+- Each product's last 8 weeks are backtested, SBA against a 4-week mean (`backtest_wape_*`), so you can see how far to
+  trust its forecast.
+- Never reordered automatically: products that have stopped selling (dead stock) and products with under three weeks
+  of sales. Returns (negative quantities) are not counted as demand, and the current, unfinished week is left out.
+
+The same planner runs inside the [Masmatix Business Suite](https://github.com/MHKhan50/masmatix-business-suite) till as
+its reorder report, with identical numbers (tested on both sides).
+
 ## Project layout
 
 ```
@@ -154,11 +174,14 @@ src/supplywatch/
   metrics.py       WAPE, MASE, bias, alert metrics, product-level paired bootstrap
   report.py        summary and figures
   cli.py           the `supplywatch` command
+  reorder.py       `supplywatch reorder`: reorder list from a shop's own sales export
 tests/             18 tests: method correctness, metrics, no-leakage checks, end-to-end CLI on synthetic data
 ```
 
 ## Changelog
 
+- **0.3.0:** `supplywatch reorder` for a shop's own sales export (forecast, safety stock, order quantity,
+  per-product backtest). The study, its data and its results are unchanged.
 - **0.2.0:**
   - added Croston, SBA, TSB and gradient boosting
   - added a two-week horizon, bias and average precision
