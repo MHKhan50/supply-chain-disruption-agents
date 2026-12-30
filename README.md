@@ -8,6 +8,17 @@ distributors? And do learned models or the product graph beat methods built for 
 
 Version `0.3.0` · Python 3.10+ · numpy, pandas, scikit-learn, matplotlib · CPU, about 30 seconds
 
+## Easy start (no terminal needed)
+
+1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.
+2. On a Mac, double-click **`start.command`** (the first time, right-click → Open, because it was downloaded).
+   On Windows or Linux, run `python -m supplywatch.ui` after `pip install -e .`.
+3. A page opens in your browser. Pick the task, choose your files, press **Run**. The result and every file it
+   writes appear on the page, with download links.
+
+The page runs only on your computer and needs the private link printed in the window; nothing is uploaded anywhere.
+It is built from the command line, so it always offers exactly what the tool can do.
+
 ## Key findings
 
 1. **Methods built for intermittent demand win.** SBA (Syntetos–Boylan) has the lowest error: WAPE 0.314 against
