@@ -8,6 +8,31 @@ distributors? And do learned models or the product graph beat methods built for 
 
 Version `0.3.0` · Python 3.10+ · numpy, pandas, scikit-learn, matplotlib · CPU, about 30 seconds
 
+## More for a shop or distributor
+
+Besides `supplywatch reorder`, these commands work on a shop's own files (CSV or Excel); the study and its results
+are unchanged.
+
+```bash
+supplywatch report --sales sales.xlsx --stock stock.csv --shop "My Shop"   # reorder list, ranges, report (EN + UR), dashboard, alert
+supplywatch events --sales sales.csv            # Ramadan, week before Eid al-Fitr, Eid al-Adha: sales vs ordinary weeks
+supplywatch price --weekly weekly.csv           # price elasticity and promotion lift per product
+supplywatch suppliers --orders purchase_orders.csv   # lead time, lateness, on-time share, single-supplier products
+supplywatch risk --headlines headlines.txt --watch "Karachi,Port Qasim,Supplier Ltd"
+supplywatch transfers --stock stock_by_warehouse.csv --need need.csv   # move stock before buying more
+supplywatch expiry --lots lots.csv --sales sales.csv                     # first-expiry-first-out and units at risk
+```
+
+| Part | What it does |
+|---|---|
+| Events | sales in Ramadan and Eid weeks as a multiple of ordinary weeks; Islamic dates from the tabular calendar (a day either way with the moon sighting) |
+| Price and promotions | log-log elasticity and promotion lift by least squares, per product with at least 8 weeks |
+| Ranges | next week's forecast with an 80% range from the product's own past errors |
+| Suppliers | median and 90th-percentile lead time, average lateness, on-time share, expected delay; products with one supplier |
+| Headline risk | headlines you supply that name a watched supplier, port, city or country together with a risk word |
+| Warehouses and expiry | transfers from surplus to short warehouses; lots in expiry order with the units that will not sell in time |
+| Outputs | weekly report in English and Urdu, a dashboard page, and a short alert message draft (sending is a person's choice) |
+
 ## Easy start (no terminal needed)
 
 1. Download this repository (green **Code** button → **Download ZIP**) and unzip it, or clone it.

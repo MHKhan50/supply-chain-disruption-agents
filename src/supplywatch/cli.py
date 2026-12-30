@@ -10,11 +10,92 @@ from . import data as D
 from .backtest import run
 from .report import figures, summarise
 from .metrics import alert_metrics
+import pandas as pd
+
+
+SHOP = ("events", "price", "suppliers", "risk", "transfers", "expiry", "report")
+
+
+def shop_cmd(args) -> int:
+    from . import reorder, shop
+
+    ap = argparse.ArgumentParser(prog=f"supplywatch {args[0]}")
+    ap.add_argument("--out", default="results/shop")
+    if args[0] in ("events", "report"):
+        ap.add_argument("--sales", required=True, help="CSV or Excel: date, product, qty")
+        ap.add_argument("--stock")
+        ap.add_argument("--lead-weeks", type=int, default=1)
+        ap.add_argument("--shop", default="")
+    elif args[0] == "price":
+        ap.add_argument("--weekly", required=True, help="week, product, qty, price[, promo]")
+    elif args[0] == "suppliers":
+        ap.add_argument("--orders", required=True, help="supplier, ordered, promised, received[, product]")
+    elif args[0] == "risk":
+        ap.add_argument("--headlines", required=True, help="text file, one headline per line")
+        ap.add_argument("--watch", required=True, help="comma-separated suppliers, cities, ports, countries")
+    elif args[0] == "transfers":
+        ap.add_argument("--stock", required=True, help="warehouse, product, stock")
+        ap.add_argument("--need", required=True, help="warehouse, product, need")
+    elif args[0] == "expiry":
+        ap.add_argument("--lots", required=True, help="product, lot, qty, expires")
+        ap.add_argument("--sales", required=True)
+    a = ap.parse_args(args[1:])
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    if args[0] == "events":
+        w = reorder.weekly_sales(shop.read_any(a.sales))
+        eff = shop.event_effects(w)
+        eff.to_csv(out / "event_effects.csv", index=False)
+        print(eff.to_string(index=False))
+    elif args[0] == "report":
+        sales = shop.read_any(a.sales)
+        stock = shop.read_any(a.stock) if a.stock else None
+        plan = reorder.plan(sales, stock, a.lead_weeks, 1)
+        w = reorder.weekly_sales(sales)
+        ranges = [{"product": p, **shop.forecast_range(w[p].to_numpy())} for p in w.columns]
+        pd.DataFrame(ranges).to_csv(out / "forecast_ranges.csv", index=False)
+        plan.to_csv(out / "reorder.csv", index=False)
+        (out / "weekly_report.md").write_text(shop.weekly_report(plan), encoding="utf-8")
+        (out / "weekly_report_ur.md").write_text(shop.weekly_report(plan, "ur"), encoding="utf-8")
+        (out / "dashboard.html").write_text(shop.dashboard(plan), encoding="utf-8")
+        (out / "alert.txt").write_text(shop.alert_text(plan, a.shop), encoding="utf-8")
+        print(shop.alert_text(plan, a.shop))
+    elif args[0] == "price":
+        d = shop.read_any(a.weekly)
+        rows = [shop.price_effect(d, p) for p in d["product"].unique()]
+        pd.DataFrame(rows).to_csv(out / "price_effects.csv", index=False)
+        print(pd.DataFrame(rows).to_string(index=False))
+    elif args[0] == "suppliers":
+        po = shop.read_any(a.orders)
+        lt = shop.lead_times(po)
+        lt.to_csv(out / "suppliers.csv", index=False)
+        print(lt.to_string(index=False))
+        if "product" in po:
+            ss = shop.single_source(po)
+            ss.to_csv(out / "single_source.csv", index=False)
+            print(f"{len(ss)} product(s) with only one supplier")
+    elif args[0] == "risk":
+        lines = Path(a.headlines).read_text(encoding="utf-8").splitlines()
+        for r in shop.headline_risk(lines, a.watch.split(",")):
+            print(f"[{r['score']}] {', '.join(r['about'])}: {r['headline']}")
+    elif args[0] == "transfers":
+        m = shop.transfers(shop.read_any(a.stock), shop.read_any(a.need))
+        m.to_csv(out / "transfers.csv", index=False)
+        print(m.to_string(index=False) if len(m) else "no moves needed")
+    elif args[0] == "expiry":
+        w = reorder.weekly_sales(shop.read_any(a.sales))
+        demand = {p: croston_rate for p, croston_rate in ((p, float(w[p].tail(8).mean())) for p in w.columns)}
+        e = shop.expiry_first(shop.read_any(a.lots), demand)
+        e.to_csv(out / "expiry.csv", index=False)
+        print(e.to_string(index=False))
+    return 0
 
 
 def main(argv=None) -> dict:
     import sys
     args = sys.argv[1:] if argv is None else list(argv)
+    if args[:1] and args[0] in SHOP:
+        return {"exit": shop_cmd(args)}
     if args[:1] == ["reorder"]:                       # supplywatch reorder --sales ... (for a shop's own data)
         from .reorder import main as reorder_main
         reorder_main(args[1:])
