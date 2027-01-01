@@ -17,6 +17,7 @@ dev = ["pytest>=7.4", "openpyxl>=3.1"]
 
 [project.scripts]
 supplywatch = "supplywatch.cli:main"
+supplywatch-mcp = "supplywatch.mcp_server:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
