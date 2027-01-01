@@ -1,0 +1,547 @@
+date,product,qty
+2026-06-01,Basmati rice 5kg,5
+2026-06-01,Cooking oil 1L,12
+2026-06-01,Tea 900g,2
+2026-06-02,Basmati rice 5kg,5
+2026-06-02,Cooking oil 1L,9
+2026-06-02,Tea 900g,3
+2026-06-03,Basmati rice 5kg,8
+2026-06-03,Cooking oil 1L,10
+2026-06-03,Tea 900g,0
+2026-06-04,Basmati rice 5kg,6
+2026-06-04,Cooking oil 1L,10
+2026-06-04,Tea 900g,0
+2026-06-05,Basmati rice 5kg,1
+2026-06-05,Cooking oil 1L,3
+2026-06-05,Tea 900g,1
+2026-06-06,Basmati rice 5kg,4
+2026-06-06,Cooking oil 1L,17
+2026-06-06,Tea 900g,0
+2026-06-07,Basmati rice 5kg,6
+2026-06-07,Cooking oil 1L,11
+2026-06-07,Tea 900g,0
+2026-06-08,Basmati rice 5kg,10
+2026-06-08,Cooking oil 1L,5
+2026-06-08,Tea 900g,0
+2026-06-09,Basmati rice 5kg,5
+2026-06-09,Cooking oil 1L,9
+2026-06-09,Tea 900g,3
+2026-06-10,Basmati rice 5kg,6
+2026-06-10,Cooking oil 1L,6
+2026-06-10,Tea 900g,3
+2026-06-11,Basmati rice 5kg,4
+2026-06-11,Cooking oil 1L,10
+2026-06-11,Tea 900g,0
+2026-06-12,Basmati rice 5kg,2
+2026-06-12,Cooking oil 1L,5
+2026-06-12,Tea 900g,2
+2026-06-13,Basmati rice 5kg,5
+2026-06-13,Cooking oil 1L,6
+2026-06-13,Tea 900g,0
+2026-06-14,Basmati rice 5kg,5
+2026-06-14,Cooking oil 1L,10
+2026-06-14,Tea 900g,0
+2026-06-15,Basmati rice 5kg,9
+2026-06-15,Cooking oil 1L,11
+2026-06-15,Tea 900g,3
+2026-06-16,Basmati rice 5kg,2
+2026-06-16,Cooking oil 1L,7
+2026-06-16,Tea 900g,4
+2026-06-17,Basmati rice 5kg,3
+2026-06-17,Cooking oil 1L,7
+2026-06-17,Tea 900g,0
+2026-06-18,Basmati rice 5kg,1
+2026-06-18,Cooking oil 1L,9
+2026-06-18,Tea 900g,2
+2026-06-19,Basmati rice 5kg,1
+2026-06-19,Cooking oil 1L,0
+2026-06-19,Tea 900g,0
+2026-06-20,Basmati rice 5kg,4
+2026-06-20,Cooking oil 1L,9
+2026-06-20,Tea 900g,0
+2026-06-21,Basmati rice 5kg,6
+2026-06-21,Cooking oil 1L,11
+2026-06-21,Tea 900g,0
+2026-06-22,Basmati rice 5kg,7
+2026-06-22,Cooking oil 1L,10
+2026-06-22,Tea 900g,4
+2026-06-23,Basmati rice 5kg,8
+2026-06-23,Cooking oil 1L,12
+2026-06-23,Tea 900g,0
+2026-06-24,Basmati rice 5kg,4
+2026-06-24,Cooking oil 1L,12
+2026-06-24,Tea 900g,0
+2026-06-25,Basmati rice 5kg,2
+2026-06-25,Cooking oil 1L,16
+2026-06-25,Tea 900g,0
+2026-06-26,Basmati rice 5kg,5
+2026-06-26,Cooking oil 1L,10
+2026-06-26,Tea 900g,0
+2026-06-27,Basmati rice 5kg,4
+2026-06-27,Cooking oil 1L,8
+2026-06-27,Tea 900g,0
+2026-06-28,Basmati rice 5kg,6
+2026-06-28,Cooking oil 1L,0
+2026-06-28,Tea 900g,1
+2026-06-29,Basmati rice 5kg,2
+2026-06-29,Cooking oil 1L,9
+2026-06-29,Tea 900g,2
+2026-06-30,Basmati rice 5kg,5
+2026-06-30,Cooking oil 1L,11
+2026-06-30,Tea 900g,0
+2026-07-01,Basmati rice 5kg,4
+2026-07-01,Cooking oil 1L,12
+2026-07-01,Tea 900g,0
+2026-07-02,Basmati rice 5kg,8
+2026-07-02,Cooking oil 1L,12
+2026-07-02,Tea 900g,0
+2026-07-03,Basmati rice 5kg,5
+2026-07-03,Cooking oil 1L,11
+2026-07-03,Tea 900g,0
+2026-07-04,Basmati rice 5kg,6
+2026-07-04,Cooking oil 1L,9
+2026-07-04,Tea 900g,3
+2026-07-05,Basmati rice 5kg,4
+2026-07-05,Cooking oil 1L,8
+2026-07-05,Tea 900g,0
+2026-07-06,Basmati rice 5kg,8
+2026-07-06,Cooking oil 1L,15
+2026-07-06,Tea 900g,4
+2026-07-07,Basmati rice 5kg,3
+2026-07-07,Cooking oil 1L,10
+2026-07-07,Tea 900g,0
+2026-07-08,Basmati rice 5kg,6
+2026-07-08,Cooking oil 1L,9
+2026-07-08,Tea 900g,0
+2026-07-09,Basmati rice 5kg,11
+2026-07-09,Cooking oil 1L,11
+2026-07-09,Tea 900g,2
+2026-07-10,Basmati rice 5kg,5
+2026-07-10,Cooking oil 1L,14
+2026-07-10,Tea 900g,3
+2026-07-11,Basmati rice 5kg,8
+2026-07-11,Cooking oil 1L,5
+2026-07-11,Tea 900g,0
+2026-07-12,Basmati rice 5kg,8
+2026-07-12,Cooking oil 1L,10
+2026-07-12,Tea 900g,1
+2026-07-13,Basmati rice 5kg,5
+2026-07-13,Cooking oil 1L,12
+2026-07-13,Tea 900g,4
+2026-07-14,Basmati rice 5kg,0
+2026-07-14,Cooking oil 1L,12
+2026-07-14,Tea 900g,0
+2026-07-15,Basmati rice 5kg,6
+2026-07-15,Cooking oil 1L,14
+2026-07-15,Tea 900g,0
+2026-07-16,Basmati rice 5kg,6
+2026-07-16,Cooking oil 1L,9
+2026-07-16,Tea 900g,3
+2026-07-17,Basmati rice 5kg,8
+2026-07-17,Cooking oil 1L,8
+2026-07-17,Tea 900g,6
+2026-07-18,Basmati rice 5kg,3
+2026-07-18,Cooking oil 1L,8
+2026-07-18,Tea 900g,0
+2026-07-19,Basmati rice 5kg,6
+2026-07-19,Cooking oil 1L,12
+2026-07-19,Tea 900g,1
+2026-07-20,Basmati rice 5kg,2
+2026-07-20,Cooking oil 1L,4
+2026-07-20,Tea 900g,3
+2026-07-21,Basmati rice 5kg,9
+2026-07-21,Cooking oil 1L,12
+2026-07-21,Tea 900g,4
+2026-07-22,Basmati rice 5kg,3
+2026-07-22,Cooking oil 1L,7
+2026-07-22,Tea 900g,3
+2026-07-23,Basmati rice 5kg,3
+2026-07-23,Cooking oil 1L,16
+2026-07-23,Tea 900g,0
+2026-07-24,Basmati rice 5kg,5
+2026-07-24,Cooking oil 1L,16
+2026-07-24,Tea 900g,0
+2026-07-25,Basmati rice 5kg,6
+2026-07-25,Cooking oil 1L,11
+2026-07-25,Tea 900g,0
+2026-07-26,Basmati rice 5kg,3
+2026-07-26,Cooking oil 1L,15
+2026-07-26,Tea 900g,0
+2026-07-27,Basmati rice 5kg,4
+2026-07-27,Cooking oil 1L,14
+2026-07-27,Tea 900g,3
+2026-07-28,Basmati rice 5kg,6
+2026-07-28,Cooking oil 1L,7
+2026-07-28,Tea 900g,1
+2026-07-29,Basmati rice 5kg,1
+2026-07-29,Cooking oil 1L,13
+2026-07-29,Tea 900g,0
+2026-07-30,Basmati rice 5kg,4
+2026-07-30,Cooking oil 1L,9
+2026-07-30,Tea 900g,3
+2026-07-31,Basmati rice 5kg,5
+2026-07-31,Cooking oil 1L,14
+2026-07-31,Tea 900g,0
+2026-08-01,Basmati rice 5kg,9
+2026-08-01,Cooking oil 1L,4
+2026-08-01,Tea 900g,3
+2026-08-02,Basmati rice 5kg,1
+2026-08-02,Cooking oil 1L,14
+2026-08-02,Tea 900g,1
+2026-08-03,Basmati rice 5kg,5
+2026-08-03,Cooking oil 1L,14
+2026-08-03,Tea 900g,0
+2026-08-04,Basmati rice 5kg,10
+2026-08-04,Cooking oil 1L,10
+2026-08-04,Tea 900g,3
+2026-08-05,Basmati rice 5kg,8
+2026-08-05,Cooking oil 1L,6
+2026-08-05,Tea 900g,2
+2026-08-06,Basmati rice 5kg,2
+2026-08-06,Cooking oil 1L,7
+2026-08-06,Tea 900g,0
+2026-08-07,Basmati rice 5kg,7
+2026-08-07,Cooking oil 1L,8
+2026-08-07,Tea 900g,5
+2026-08-08,Basmati rice 5kg,2
+2026-08-08,Cooking oil 1L,7
+2026-08-08,Tea 900g,4
+2026-08-09,Basmati rice 5kg,4
+2026-08-09,Cooking oil 1L,5
+2026-08-09,Tea 900g,2
+2026-08-10,Basmati rice 5kg,3
+2026-08-10,Cooking oil 1L,11
+2026-08-10,Tea 900g,0
+2026-08-11,Basmati rice 5kg,6
+2026-08-11,Cooking oil 1L,16
+2026-08-11,Tea 900g,0
+2026-08-12,Basmati rice 5kg,0
+2026-08-12,Cooking oil 1L,6
+2026-08-12,Tea 900g,0
+2026-08-13,Basmati rice 5kg,4
+2026-08-13,Cooking oil 1L,8
+2026-08-13,Tea 900g,0
+2026-08-14,Basmati rice 5kg,9
+2026-08-14,Cooking oil 1L,12
+2026-08-14,Tea 900g,0
+2026-08-15,Basmati rice 5kg,0
+2026-08-15,Cooking oil 1L,8
+2026-08-15,Tea 900g,0
+2026-08-16,Basmati rice 5kg,10
+2026-08-16,Cooking oil 1L,2
+2026-08-16,Tea 900g,0
+2026-08-17,Basmati rice 5kg,11
+2026-08-17,Cooking oil 1L,0
+2026-08-17,Tea 900g,3
+2026-08-18,Basmati rice 5kg,7
+2026-08-18,Cooking oil 1L,13
+2026-08-18,Tea 900g,0
+2026-08-19,Basmati rice 5kg,5
+2026-08-19,Cooking oil 1L,7
+2026-08-19,Tea 900g,0
+2026-08-20,Basmati rice 5kg,3
+2026-08-20,Cooking oil 1L,8
+2026-08-20,Tea 900g,4
+2026-08-21,Basmati rice 5kg,6
+2026-08-21,Cooking oil 1L,8
+2026-08-21,Tea 900g,2
+2026-08-22,Basmati rice 5kg,7
+2026-08-22,Cooking oil 1L,0
+2026-08-22,Tea 900g,0
+2026-08-23,Basmati rice 5kg,7
+2026-08-23,Cooking oil 1L,10
+2026-08-23,Tea 900g,0
+2026-08-24,Basmati rice 5kg,1
+2026-08-24,Cooking oil 1L,14
+2026-08-24,Tea 900g,0
+2026-08-25,Basmati rice 5kg,4
+2026-08-25,Cooking oil 1L,14
+2026-08-25,Tea 900g,2
+2026-08-26,Basmati rice 5kg,6
+2026-08-26,Cooking oil 1L,10
+2026-08-26,Tea 900g,0
+2026-08-27,Basmati rice 5kg,3
+2026-08-27,Cooking oil 1L,15
+2026-08-27,Tea 900g,2
+2026-08-28,Basmati rice 5kg,10
+2026-08-28,Cooking oil 1L,13
+2026-08-28,Tea 900g,0
+2026-08-29,Basmati rice 5kg,7
+2026-08-29,Cooking oil 1L,7
+2026-08-29,Tea 900g,4
+2026-08-30,Basmati rice 5kg,5
+2026-08-30,Cooking oil 1L,12
+2026-08-30,Tea 900g,0
+2026-08-31,Basmati rice 5kg,5
+2026-08-31,Cooking oil 1L,10
+2026-08-31,Tea 900g,0
+2026-09-01,Basmati rice 5kg,5
+2026-09-01,Cooking oil 1L,13
+2026-09-01,Tea 900g,3
+2026-09-02,Basmati rice 5kg,4
+2026-09-02,Cooking oil 1L,11
+2026-09-02,Tea 900g,0
+2026-09-03,Basmati rice 5kg,5
+2026-09-03,Cooking oil 1L,10
+2026-09-03,Tea 900g,0
+2026-09-04,Basmati rice 5kg,2
+2026-09-04,Cooking oil 1L,0
+2026-09-04,Tea 900g,0
+2026-09-05,Basmati rice 5kg,7
+2026-09-05,Cooking oil 1L,6
+2026-09-05,Tea 900g,0
+2026-09-06,Basmati rice 5kg,6
+2026-09-06,Cooking oil 1L,3
+2026-09-06,Tea 900g,2
+2026-09-07,Basmati rice 5kg,3
+2026-09-07,Cooking oil 1L,16
+2026-09-07,Tea 900g,0
+2026-09-08,Basmati rice 5kg,2
+2026-09-08,Cooking oil 1L,9
+2026-09-08,Tea 900g,0
+2026-09-09,Basmati rice 5kg,9
+2026-09-09,Cooking oil 1L,12
+2026-09-09,Tea 900g,0
+2026-09-10,Basmati rice 5kg,7
+2026-09-10,Cooking oil 1L,14
+2026-09-10,Tea 900g,0
+2026-09-11,Basmati rice 5kg,5
+2026-09-11,Cooking oil 1L,12
+2026-09-11,Tea 900g,0
+2026-09-12,Basmati rice 5kg,8
+2026-09-12,Cooking oil 1L,7
+2026-09-12,Tea 900g,3
+2026-09-13,Basmati rice 5kg,8
+2026-09-13,Cooking oil 1L,9
+2026-09-13,Tea 900g,0
+2026-09-14,Basmati rice 5kg,12
+2026-09-14,Cooking oil 1L,9
+2026-09-14,Tea 900g,0
+2026-09-15,Basmati rice 5kg,3
+2026-09-15,Cooking oil 1L,10
+2026-09-15,Tea 900g,0
+2026-09-16,Basmati rice 5kg,8
+2026-09-16,Cooking oil 1L,9
+2026-09-16,Tea 900g,0
+2026-09-17,Basmati rice 5kg,6
+2026-09-17,Cooking oil 1L,10
+2026-09-17,Tea 900g,2
+2026-09-18,Basmati rice 5kg,7
+2026-09-18,Cooking oil 1L,3
+2026-09-18,Tea 900g,2
+2026-09-19,Basmati rice 5kg,4
+2026-09-19,Cooking oil 1L,1
+2026-09-19,Tea 900g,2
+2026-09-20,Basmati rice 5kg,7
+2026-09-20,Cooking oil 1L,13
+2026-09-20,Tea 900g,4
+2026-09-21,Basmati rice 5kg,10
+2026-09-21,Cooking oil 1L,12
+2026-09-21,Tea 900g,4
+2026-09-22,Basmati rice 5kg,3
+2026-09-22,Cooking oil 1L,10
+2026-09-22,Tea 900g,2
+2026-09-23,Basmati rice 5kg,1
+2026-09-23,Cooking oil 1L,9
+2026-09-23,Tea 900g,3
+2026-09-24,Basmati rice 5kg,1
+2026-09-24,Cooking oil 1L,14
+2026-09-24,Tea 900g,1
+2026-09-25,Basmati rice 5kg,6
+2026-09-25,Cooking oil 1L,10
+2026-09-25,Tea 900g,0
+2026-09-26,Basmati rice 5kg,7
+2026-09-26,Cooking oil 1L,12
+2026-09-26,Tea 900g,1
+2026-09-27,Basmati rice 5kg,3
+2026-09-27,Cooking oil 1L,5
+2026-09-27,Tea 900g,2
+2026-09-28,Basmati rice 5kg,6
+2026-09-28,Cooking oil 1L,9
+2026-09-28,Tea 900g,1
+2026-09-29,Basmati rice 5kg,5
+2026-09-29,Cooking oil 1L,8
+2026-09-29,Tea 900g,0
+2026-09-30,Basmati rice 5kg,4
+2026-09-30,Cooking oil 1L,9
+2026-09-30,Tea 900g,0
+2026-10-01,Basmati rice 5kg,5
+2026-10-01,Cooking oil 1L,0
+2026-10-01,Tea 900g,0
+2026-10-02,Basmati rice 5kg,6
+2026-10-02,Cooking oil 1L,7
+2026-10-02,Tea 900g,1
+2026-10-03,Basmati rice 5kg,5
+2026-10-03,Cooking oil 1L,8
+2026-10-03,Tea 900g,3
+2026-10-04,Basmati rice 5kg,7
+2026-10-04,Cooking oil 1L,8
+2026-10-04,Tea 900g,0
+2026-10-05,Basmati rice 5kg,7
+2026-10-05,Cooking oil 1L,11
+2026-10-05,Tea 900g,2
+2026-10-06,Basmati rice 5kg,2
+2026-10-06,Cooking oil 1L,8
+2026-10-06,Tea 900g,0
+2026-10-07,Basmati rice 5kg,4
+2026-10-07,Cooking oil 1L,10
+2026-10-07,Tea 900g,3
+2026-10-08,Basmati rice 5kg,5
+2026-10-08,Cooking oil 1L,10
+2026-10-08,Tea 900g,0
+2026-10-09,Basmati rice 5kg,8
+2026-10-09,Cooking oil 1L,0
+2026-10-09,Tea 900g,0
+2026-10-10,Basmati rice 5kg,6
+2026-10-10,Cooking oil 1L,12
+2026-10-10,Tea 900g,2
+2026-10-11,Basmati rice 5kg,7
+2026-10-11,Cooking oil 1L,13
+2026-10-11,Tea 900g,3
+2026-10-12,Basmati rice 5kg,5
+2026-10-12,Cooking oil 1L,1
+2026-10-12,Tea 900g,2
+2026-10-13,Basmati rice 5kg,6
+2026-10-13,Cooking oil 1L,18
+2026-10-13,Tea 900g,0
+2026-10-14,Basmati rice 5kg,6
+2026-10-14,Cooking oil 1L,5
+2026-10-14,Tea 900g,0
+2026-10-15,Basmati rice 5kg,7
+2026-10-15,Cooking oil 1L,12
+2026-10-15,Tea 900g,0
+2026-10-16,Basmati rice 5kg,10
+2026-10-16,Cooking oil 1L,10
+2026-10-16,Tea 900g,0
+2026-10-17,Basmati rice 5kg,9
+2026-10-17,Cooking oil 1L,7
+2026-10-17,Tea 900g,0
+2026-10-18,Basmati rice 5kg,4
+2026-10-18,Cooking oil 1L,0
+2026-10-18,Tea 900g,5
+2026-10-19,Basmati rice 5kg,4
+2026-10-19,Cooking oil 1L,13
+2026-10-19,Tea 900g,0
+2026-10-20,Basmati rice 5kg,6
+2026-10-20,Cooking oil 1L,11
+2026-10-20,Tea 900g,2
+2026-10-21,Basmati rice 5kg,6
+2026-10-21,Cooking oil 1L,13
+2026-10-21,Tea 900g,0
+2026-10-22,Basmati rice 5kg,5
+2026-10-22,Cooking oil 1L,17
+2026-10-22,Tea 900g,2
+2026-10-23,Basmati rice 5kg,2
+2026-10-23,Cooking oil 1L,3
+2026-10-23,Tea 900g,4
+2026-10-24,Basmati rice 5kg,4
+2026-10-24,Cooking oil 1L,16
+2026-10-24,Tea 900g,0
+2026-10-25,Basmati rice 5kg,6
+2026-10-25,Cooking oil 1L,4
+2026-10-25,Tea 900g,2
+2026-10-26,Basmati rice 5kg,6
+2026-10-26,Cooking oil 1L,13
+2026-10-26,Tea 900g,0
+2026-10-27,Basmati rice 5kg,4
+2026-10-27,Cooking oil 1L,16
+2026-10-27,Tea 900g,3
+2026-10-28,Basmati rice 5kg,5
+2026-10-28,Cooking oil 1L,8
+2026-10-28,Tea 900g,0
+2026-10-29,Basmati rice 5kg,6
+2026-10-29,Cooking oil 1L,12
+2026-10-29,Tea 900g,0
+2026-10-30,Basmati rice 5kg,11
+2026-10-30,Cooking oil 1L,11
+2026-10-30,Tea 900g,5
+2026-10-31,Basmati rice 5kg,4
+2026-10-31,Cooking oil 1L,10
+2026-10-31,Tea 900g,0
+2026-11-01,Basmati rice 5kg,6
+2026-11-01,Cooking oil 1L,12
+2026-11-01,Tea 900g,0
+2026-11-02,Basmati rice 5kg,1
+2026-11-02,Cooking oil 1L,6
+2026-11-02,Tea 900g,0
+2026-11-03,Basmati rice 5kg,3
+2026-11-03,Cooking oil 1L,6
+2026-11-03,Tea 900g,0
+2026-11-04,Basmati rice 5kg,7
+2026-11-04,Cooking oil 1L,11
+2026-11-04,Tea 900g,3
+2026-11-05,Basmati rice 5kg,5
+2026-11-05,Cooking oil 1L,4
+2026-11-05,Tea 900g,0
+2026-11-06,Basmati rice 5kg,5
+2026-11-06,Cooking oil 1L,12
+2026-11-06,Tea 900g,1
+2026-11-07,Basmati rice 5kg,7
+2026-11-07,Cooking oil 1L,14
+2026-11-07,Tea 900g,0
+2026-11-08,Basmati rice 5kg,9
+2026-11-08,Cooking oil 1L,11
+2026-11-08,Tea 900g,4
+2026-11-09,Basmati rice 5kg,4
+2026-11-09,Cooking oil 1L,13
+2026-11-09,Tea 900g,3
+2026-11-10,Basmati rice 5kg,8
+2026-11-10,Cooking oil 1L,3
+2026-11-10,Tea 900g,0
+2026-11-11,Basmati rice 5kg,5
+2026-11-11,Cooking oil 1L,12
+2026-11-11,Tea 900g,4
+2026-11-12,Basmati rice 5kg,9
+2026-11-12,Cooking oil 1L,7
+2026-11-12,Tea 900g,0
+2026-11-13,Basmati rice 5kg,2
+2026-11-13,Cooking oil 1L,8
+2026-11-13,Tea 900g,2
+2026-11-14,Basmati rice 5kg,6
+2026-11-14,Cooking oil 1L,18
+2026-11-14,Tea 900g,0
+2026-11-15,Basmati rice 5kg,4
+2026-11-15,Cooking oil 1L,9
+2026-11-15,Tea 900g,4
+2026-11-16,Basmati rice 5kg,6
+2026-11-16,Cooking oil 1L,10
+2026-11-16,Tea 900g,0
+2026-11-17,Basmati rice 5kg,5
+2026-11-17,Cooking oil 1L,10
+2026-11-17,Tea 900g,0
+2026-11-18,Basmati rice 5kg,5
+2026-11-18,Cooking oil 1L,14
+2026-11-18,Tea 900g,4
+2026-11-19,Basmati rice 5kg,5
+2026-11-19,Cooking oil 1L,7
+2026-11-19,Tea 900g,0
+2026-11-20,Basmati rice 5kg,9
+2026-11-20,Cooking oil 1L,8
+2026-11-20,Tea 900g,0
+2026-11-21,Basmati rice 5kg,6
+2026-11-21,Cooking oil 1L,8
+2026-11-21,Tea 900g,0
+2026-11-22,Basmati rice 5kg,3
+2026-11-22,Cooking oil 1L,2
+2026-11-22,Tea 900g,0
+2026-11-23,Basmati rice 5kg,6
+2026-11-23,Cooking oil 1L,4
+2026-11-23,Tea 900g,0
+2026-11-24,Basmati rice 5kg,7
+2026-11-24,Cooking oil 1L,3
+2026-11-24,Tea 900g,2
+2026-11-25,Basmati rice 5kg,5
+2026-11-25,Cooking oil 1L,7
+2026-11-25,Tea 900g,0
+2026-11-26,Basmati rice 5kg,6
+2026-11-26,Cooking oil 1L,16
+2026-11-26,Tea 900g,0
+2026-11-27,Basmati rice 5kg,11
+2026-11-27,Cooking oil 1L,11
+2026-11-27,Tea 900g,0
+2026-11-28,Basmati rice 5kg,3
+2026-11-28,Cooking oil 1L,1
+2026-11-28,Tea 900g,0
+2026-11-29,Basmati rice 5kg,7
+2026-11-29,Cooking oil 1L,12
+2026-11-29,Tea 900g,0

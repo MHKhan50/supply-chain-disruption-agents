@@ -96,7 +96,13 @@ def plan(sales: pd.DataFrame, stock: pd.DataFrame | None = None, lead: int = 1, 
     w = weekly_sales(sales, today=today, **cols)
     on_hand = {}
     if stock is not None:
-        on_hand = dict(zip(stock["product"].astype(str), pd.to_numeric(stock["stock"], errors="coerce")))
+        cols_lower = {c.lower().strip(): c for c in stock.columns}
+        prod = cols_lower.get("product") or cols_lower.get("item") or cols_lower.get("name")
+        qty = next((cols_lower[k] for k in ("stock", "on_hand", "on hand", "qty", "quantity") if k in cols_lower), None)
+        if not prod or not qty:
+            raise ValueError("the stock file needs a product column (product, item or name) and a stock column "
+                             f"(stock, on_hand or qty); it has: {', '.join(map(str, stock.columns))}")
+        on_hand = dict(zip(stock[prod].astype(str), pd.to_numeric(stock[qty], errors="coerce"), strict=False))
     rows = [plan_one(str(p), w[p].to_numpy(), on_hand.get(str(p)), lead, review) for p in w.columns]
     out = pd.DataFrame(rows)
     key = pd.to_numeric(out["order_qty"], errors="coerce").fillna(-1)
@@ -115,11 +121,12 @@ def main(argv=None) -> pd.DataFrame:
     ap.add_argument("--date-col", default="date")
     ap.add_argument("--product-col", default="product")
     ap.add_argument("--qty-col", default="qty")
+    ap.add_argument("--today", help="plan as of this date (YYYY-MM-DD), e.g. to rerun an old sales export")
     a = ap.parse_args(argv)
     sales = pd.read_csv(a.sales)
     stock = pd.read_csv(a.stock) if a.stock else None
-    out = plan(sales, stock, a.lead_weeks, a.review_weeks, date_col=a.date_col, product_col=a.product_col,
-               qty_col=a.qty_col)
+    out = plan(sales, stock, a.lead_weeks, a.review_weeks, today=pd.Timestamp(a.today) if a.today else None,
+               date_col=a.date_col, product_col=a.product_col, qty_col=a.qty_col)
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(a.out, index=False)
     need = out[pd.to_numeric(out["order_qty"], errors="coerce").fillna(0) > 0]

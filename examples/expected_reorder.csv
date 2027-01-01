@@ -1,0 +1,4 @@
+product,weeks_of_history,weeks_with_sales,stock,method,weekly_forecast,safety_stock,reorder_point,order_qty,backtest_wape_sba,backtest_wape_mean4,note
+Cooking oil 1L,26,26,25,SBA,61.84,30,154,129,0.128,0.155,order now to cover 2 week(s) plus safety stock
+Basmati rice 5kg,26,26,40,SBA,36.79,16,90,50,0.125,0.093,order now to cover 2 week(s) plus safety stock
+Tea 900g,26,25,30,SBA,7.13,10,25,0,0.348,0.379,enough stock
