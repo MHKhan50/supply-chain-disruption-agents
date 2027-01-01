@@ -5,7 +5,6 @@ from __future__ import annotations
 
 import subprocess
 from pathlib import Path
-from typing import Dict
 
 import pandas as pd
 
@@ -22,7 +21,7 @@ def fetch(root: str = "data") -> Path:
     return p / "Raw Dataset" / "Homogenoeus"
 
 
-def load(root: str = "data") -> Dict:
+def load(root: str = "data") -> dict:
     base = fetch(root)
     series = {}
     for k, f in FILES.items():

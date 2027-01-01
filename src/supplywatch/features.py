@@ -6,15 +6,13 @@ future. ``tests/test_features.py`` checks this property directly.
 """
 from __future__ import annotations
 
-from typing import Dict
-
 import numpy as np
 import pandas as pd
 
 SIGNALS = ("sales", "delivery", "production", "issue")
 
 
-def build_frame(W: Dict[str, pd.DataFrame], nodes: pd.DataFrame, lags: int = 4, horizon: int = 1) -> pd.DataFrame:
+def build_frame(W: dict[str, pd.DataFrame], nodes: pd.DataFrame, lags: int = 4, horizon: int = 1) -> pd.DataFrame:
     """Rows for every week t with enough history. ``y`` and ``deliv`` are the targets at week t."""
     if horizon < 1 or lags < 1:
         raise ValueError("lags and horizon must be at least 1")
@@ -36,7 +34,7 @@ def build_frame(W: Dict[str, pd.DataFrame], nodes: pd.DataFrame, lags: int = 4, 
     return pd.DataFrame(rows)
 
 
-def history(W: Dict[str, pd.DataFrame], product: str, until: int) -> np.ndarray:
+def history(W: dict[str, pd.DataFrame], product: str, until: int) -> np.ndarray:
     """Sales of one product for weeks 0 .. until-1 (the information available at the forecast origin)."""
     return W["sales"][product].to_numpy(float)[:until]
 

@@ -3,7 +3,6 @@ from __future__ import annotations
 
 from pathlib import Path
 
-import numpy as np
 import pandas as pd
 
 from .backtest import FORECASTERS, WARNERS
@@ -13,7 +12,7 @@ BLUE, YELLOW, RED, GREEN = "#1f4e9c", "#e8b100", "#c8102e", "#7bc96f"
 
 
 def summarise(P: pd.DataFrame, rate: float = 0.2) -> dict:
-    s = {"rows": int(len(P)), "products": int(P["product"].nunique()), "test_weeks": int(P.t.nunique()),
+    s = {"rows": len(P), "products": int(P["product"].nunique()), "test_weeks": int(P.t.nunique()),
          "zero_order_share": float((P.y == 0).mean()), "forecast": {}, "shortfall": {}}
     for m in FORECASTERS:
         s["forecast"][m] = {"wape": wape(P.y, P[m]), "mase_vs_naive": mase(P.y, P[m], P.naive), "bias": bias(P.y, P[m])}
@@ -21,7 +20,7 @@ def summarise(P: pd.DataFrame, rate: float = 0.2) -> dict:
     s["best_forecaster"] = best
     s["wape_difference_vs_mean4_ci"] = {m: paired_bootstrap(P, "mean4", m) for m in FORECASTERS if m != "mean4"}
     S = P[(P.y > 0) & P["logistic"].notna()]
-    s["shortfall"]["rows"] = int(len(S))
+    s["shortfall"]["rows"] = len(S)
     s["shortfall"]["base_rate"] = float(S.short.mean())
     for w in WARNERS:
         s["shortfall"][w] = alert_metrics(S.short, S[w], rate)

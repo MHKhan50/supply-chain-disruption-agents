@@ -1,11 +1,12 @@
 """Rolling-origin backtest: for each test week, fit on every earlier week and forecast that week for all products."""
 from __future__ import annotations
 
-from typing import Dict
-
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import HistGradientBoostingClassifier, HistGradientBoostingRegressor
+from sklearn.ensemble import (
+    HistGradientBoostingClassifier,
+    HistGradientBoostingRegressor,
+)
 from sklearn.linear_model import LogisticRegression, Ridge
 
 from .features import SIGNALS, build_frame, history, lag_columns
@@ -23,7 +24,7 @@ def is_shortfall(df: pd.DataFrame, cutoff: float) -> pd.Series:
     return (df["y"] > 0) & (df["deliv"] < cutoff * df["y"])
 
 
-def run(W: Dict[str, pd.DataFrame], nodes: pd.DataFrame, test_weeks: int = 10, lags: int = 4, horizon: int = 1,
+def run(W: dict[str, pd.DataFrame], nodes: pd.DataFrame, test_weeks: int = 10, lags: int = 4, horizon: int = 1,
         cutoff: float = 0.7, seed: int = 0) -> pd.DataFrame:
     F = build_frame(W, nodes, lags=lags, horizon=horizon)
     own, peer = lag_columns("sales", lags), lag_columns("peer", lags)

@@ -7,9 +7,9 @@ from __future__ import annotations
 
 import math
 import re
+from collections.abc import Iterable
 from datetime import date, timedelta
 from pathlib import Path
-from typing import Iterable, Optional
 
 import numpy as np
 import pandas as pd
@@ -147,7 +147,7 @@ def lead_times(po: pd.DataFrame) -> pd.DataFrame:
     return out.reset_index().sort_values("on_time")
 
 
-def single_source(items: pd.DataFrame, sales_value: Optional[pd.Series] = None) -> pd.DataFrame:
+def single_source(items: pd.DataFrame, sales_value: pd.Series | None = None) -> pd.DataFrame:
     """Products with only one supplier, the biggest sellers first: where one late supplier empties a shelf."""
     n = items.groupby("product")["supplier"].nunique()
     one = n[n == 1].index
@@ -258,7 +258,7 @@ def alert_text(plan: pd.DataFrame, shop: str = "") -> str:
     return f"{shop + ': ' if shop else ''}{len(need)} item(s) need ordering: {items}. Full list in the weekly report."
 
 
-def dashboard(plan: pd.DataFrame, accuracy: Optional[pd.DataFrame] = None) -> str:
+def dashboard(plan: pd.DataFrame, accuracy: pd.DataFrame | None = None) -> str:
     top = plan.head(15)
     vals = pd.to_numeric(top["order_qty"], errors="coerce").fillna(0)
     mx = max(vals.max(), 1)

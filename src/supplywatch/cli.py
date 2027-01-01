@@ -5,13 +5,13 @@ import argparse
 import json
 from pathlib import Path
 
+import pandas as pd
+
 from . import __version__
 from . import data as D
 from .backtest import run
-from .report import figures, summarise
 from .metrics import alert_metrics
-import pandas as pd
-
+from .report import figures, summarise
 
 SHOP = ("events", "price", "suppliers", "risk", "transfers", "expiry", "report")
 
@@ -113,7 +113,7 @@ def main(argv=None) -> dict:
     ds = D.load(a.data)
     W = {k: D.weekly(v) for k, v in ds["series"].items()}
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
-    result = {"version": __version__, "weeks": int(len(W["sales"])), "horizons": {}}
+    result = {"version": __version__, "weeks": len(W["sales"]), "horizons": {}}
     P1 = None
     for h in (1, 2):
         P = run(W, ds["nodes"], test_weeks=a.test_weeks, lags=a.lags, horizon=h, cutoff=a.cutoff)

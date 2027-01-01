@@ -17,7 +17,6 @@ from __future__ import annotations
 
 import math
 from pathlib import Path
-from typing import Optional
 
 import numpy as np
 import pandas as pd
@@ -31,7 +30,7 @@ STOPPED_AFTER = 4
 
 
 def weekly_sales(df: pd.DataFrame, date_col="date", product_col="product", qty_col="qty",
-                 today: Optional[pd.Timestamp] = None) -> pd.DataFrame:
+                 today: pd.Timestamp | None = None) -> pd.DataFrame:
     """Units per product per complete Monday-to-Sunday week (rows: week start, columns: product)."""
     d = df[[date_col, product_col, qty_col]].copy()
     d[date_col] = pd.to_datetime(d[date_col], errors="coerce")
@@ -59,7 +58,7 @@ def _one_step(y: np.ndarray):
     return np.array(sba), np.array(mean4), y[2:]
 
 
-def plan_one(product: str, y: np.ndarray, stock: Optional[float], lead: int, review: int) -> dict:
+def plan_one(product: str, y: np.ndarray, stock: float | None, lead: int, review: int) -> dict:
     y = np.asarray(y, float)
     weeks_with_sales = int((y > 0).sum())
     trailing = int(len(y) - (np.flatnonzero(y > 0)[-1] + 1)) if weeks_with_sales else len(y)
@@ -92,8 +91,8 @@ def plan_one(product: str, y: np.ndarray, stock: Optional[float], lead: int, rev
             "note": note}
 
 
-def plan(sales: pd.DataFrame, stock: Optional[pd.DataFrame] = None, lead: int = 1, review: int = 1,
-         today: Optional[pd.Timestamp] = None, **cols) -> pd.DataFrame:
+def plan(sales: pd.DataFrame, stock: pd.DataFrame | None = None, lead: int = 1, review: int = 1,
+         today: pd.Timestamp | None = None, **cols) -> pd.DataFrame:
     w = weekly_sales(sales, today=today, **cols)
     on_hand = {}
     if stock is not None:
